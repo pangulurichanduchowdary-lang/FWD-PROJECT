@@ -1,0 +1,145 @@
+/* Reset & Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #1e40af;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Admin Section */
+.admin-section {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#admin-form input, #admin-form select, #admin-form button {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#admin-form button {
+    background-color: #1e40af;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+#admin-form button:hover {
+    background-color: #2563eb;
+}
+
+/* Course Selection Styling */
+.course-selection, .schedule {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.course-selection {
+    flex: 1;
+    min-width: 300px;
+}
+
+#course-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.course-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    transition: all 0.3s;
+}
+
+.course-item:hover {
+    background-color: #e0f2fe;
+}
+
+.course-item button {
+    padding: 6px 12px;
+    background-color: #1e40af;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.course-item button:hover {
+    background-color: #2563eb;
+}
+
+/* Schedule Styling */
+.schedule {
+    flex: 2;
+    min-width: 600px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    min-width: 100px;
+}
+
+th {
+    background-color: #1e40af;
+    color: #fff;
+}
+
+td {
+    height: 50px;
+}
+
+td.course {
+    background-color: #bfdbfe;
+    font-weight: bold;
+    color: #1e3a8a;
+}
